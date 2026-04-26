@@ -78,8 +78,8 @@ Built by someone who used it to evaluate 740+ job offers, generate 100+ tailored
 
 ```bash
 # 1. Clone and install
-git clone https://github.com/santifer/career-ops.git
-cd career-ops && npm install
+git clone https://github.com/dev0jha/CareerOps.git
+cd CareerOps && npm install
 npx playwright install chromium   # Required for PDF generation
 
 # 2. Check setup
@@ -231,9 +231,9 @@ career-ops/
 
 ## About the Author
 
-I'm Santiago -- Head of Applied AI, former founder (built and sold a business that still runs with my name on it). I built career-ops to manage my own job search. It worked: I used it to land my current role.
+I'm Dev Hari Ojha -- Head of Applied AI, former founder (built and sold a business that still runs with my name on it). I built career-ops to manage my own job search. It worked: I used it to land my current role.
 
-My portfolio and other open source projects → [santifer.io](https://santifer.io)
+My portfolio and other open source projects → [devfolio.tech](https://devfolio.tech)
 
 ☕ [Buy me a coffee](https://buymeacoffee.com/santifer) if career-ops helped your job search.
 
